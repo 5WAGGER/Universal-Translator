@@ -1,0 +1,141 @@
+main, h1 {
+  text-align: center;
+  vertical-align: center;
+  font-family: 'Quantico', sans-serif;
+
+  
+
+
+}
+
+.body-content{
+  color: white
+  
+}
+
+:root {
+  --color: #014A53;
+  --shadow: #black;
+  --white: #ffffff;
+  
+  --brightColor: #f4e409
+
+}
+
+header{
+  margin-top: 10px; 
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.companyName{
+  text-shadow: 4px 4px var(--shadow);
+  color: var(--white);
+}
+
+
+
+.header{
+  background-color: var(--color);
+  position:absolute;
+  left:0;
+  right:0;
+  top:0;
+  height: 100px;
+}
+.header-spacer{
+  width: 300px;
+}
+
+button{        
+        display: inline-block;
+        background-color: var(--brightColor);
+        border-radius: 10px;
+        padding: 12px;
+        width: 150px;
+        color: #ffffff;
+        font-weight: bold;
+        text-align: center;
+}
+
+
+.body-content{
+  background-color: var(--color);
+  position:absolute;
+  left:0;
+  right:0;
+  top:100px;
+  height: 1500px;
+}
+
+
+.white{
+  background-color: white;
+  position:absolute;
+  left:0;
+  right:0;
+  top:1090px;
+  height: 1780px;
+
+  
+}
+
+
+img{
+  margin-bottom: 200px
+  
+}
+.secondbody{
+  background-color: var(--color);
+  position:absolute;
+  left:0;
+  right:0;
+  top:2870px;
+  height: 775px;
+}
+
+.secondwhite{
+  background-color: var(--white);
+  position:absolute;
+  left:0;
+  right:0;
+  top:3755px;
+  height: 1200px;
+}
+
+.lastbody{
+  background-color: var(--color);
+  position:absolute;
+  left:0;
+  right:0;
+  top: 5110px;
+  height: 480px
+}
+
+.strong{
+  font-weight: strong;
+  font-size: 2.8em;
+  margin-left: auto;
+  margin-right: auto;
+  color: var(--white);
+  
+  
+
+}
+
+.wrapper{
+  width: 690px;
+  margin:0 auto;
+  text-align: center;
+  background-size: cover
+
+}
+
+p{
+  color: var(--white);
+}
+
+button{
+  
+}
